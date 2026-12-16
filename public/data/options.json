@@ -1,35 +1,35 @@
 {
-  "lastUpdated": "2026-12-15T15:57:44.023Z",
+  "lastUpdated": "2026-12-16T09:44:19.709Z",
   "data": {
     "IBIT": {
       "symbol": "IBIT",
       "error": "HTTP 401",
-      "fetchedAt": "2026-12-15T15:57:37.829Z"
+      "fetchedAt": "2026-12-16T09:44:13.543Z"
     },
     "ETHA": {
       "symbol": "ETHA",
       "error": "HTTP 401",
-      "fetchedAt": "2026-12-15T15:57:38.874Z"
+      "fetchedAt": "2026-12-16T09:44:14.575Z"
     },
     "FBTC": {
       "symbol": "FBTC",
       "error": "HTTP 401",
-      "fetchedAt": "2026-12-15T15:57:39.913Z"
+      "fetchedAt": "2026-12-16T09:44:15.612Z"
     },
     "ARKB": {
       "symbol": "ARKB",
       "error": "HTTP 401",
-      "fetchedAt": "2026-12-15T15:57:40.951Z"
+      "fetchedAt": "2026-12-16T09:44:16.645Z"
     },
     "BITB": {
       "symbol": "BITB",
       "error": "HTTP 401",
-      "fetchedAt": "2026-12-15T15:57:41.986Z"
+      "fetchedAt": "2026-12-16T09:44:17.677Z"
     },
     "GBTC": {
       "symbol": "GBTC",
       "error": "HTTP 401",
-      "fetchedAt": "2026-12-15T15:57:43.022Z"
+      "fetchedAt": "2026-12-16T09:44:18.709Z"
     }
   }
 }
